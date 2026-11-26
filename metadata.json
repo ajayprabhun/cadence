@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Habit & Streak Tracker",
+  "description": "A cross-platform habit and streak tracking application with behavioral coaching, weekly and monthly analytics, privacy-first cycle tracking, and full product architecture blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
